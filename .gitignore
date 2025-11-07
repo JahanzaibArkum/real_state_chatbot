@@ -1,0 +1,7 @@
+.# Ignore stored indexes and generated artifacts
+bvectordb/
+.cache/
+__pycache__/
+*.pyc
+.env
+venv/
